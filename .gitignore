@@ -1,0 +1,12 @@
+data/
+results/
+.venv/
+*.o
+victim_synth
+observer_synth
+campaign_seq
+campaign_omp
+recovery_seq
+recovery_omp
+noise
+timing_test
