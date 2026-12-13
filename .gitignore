@@ -10,3 +10,4 @@ recovery_seq
 recovery_omp
 noise
 timing_test
+recovery_mpi
