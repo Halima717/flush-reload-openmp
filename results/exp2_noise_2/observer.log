@@ -1,0 +1,20 @@
+[observer] pid=52241  cpu=0  trials=200000  lines=64
+[observer] calibration: hit_med=85  miss_med=148  threshold=116
+[observer] campaign finished in 2.71s (73914 trials/sec)
+
+[observer] top hit lines:
+  line 42 :   142798 hits (71.40%)
+  line 41 :       11 hits (0.01%)
+  line 62 :       11 hits (0.01%)
+  line 13 :       10 hits (0.01%)
+  line 30 :       10 hits (0.01%)
+  line 14 :        9 hits (0.00%)
+  line 27 :        8 hits (0.00%)
+  line 29 :        8 hits (0.00%)
+  line 46 :        8 hits (0.00%)
+  line 57 :        8 hits (0.00%)
+
+[observer] expected secret: line 42
+[observer] *** SUCCESS: line 42 is the top-hit line! ***
+[observer] line 42 hit count: 142798 (71.40%)
+[observer] wrote data/observer_20261214_011004_247386616_52241.csv

@@ -1,0 +1,21 @@
+[observer] pid=52261  cpu=0  trials=200000  lines=64
+[observer] WARNING: hit_med >= miss_med. Is the victim running and touching line 42?
+[observer] calibration: hit_med=234  miss_med=219  threshold=226
+[observer] campaign finished in 6.21s (32197 trials/sec)
+
+[observer] top hit lines:
+  line  2 :      190 hits (0.10%)
+  line  6 :      173 hits (0.09%)
+  line 34 :      160 hits (0.08%)
+  line 38 :      152 hits (0.08%)
+  line  7 :       44 hits (0.02%)
+  line  5 :       26 hits (0.01%)
+  line 35 :       25 hits (0.01%)
+  line 37 :       25 hits (0.01%)
+  line 39 :       21 hits (0.01%)
+  line  3 :       17 hits (0.01%)
+
+[observer] expected secret: line 42
+[observer] *** WARNING: top-hit line is 2, not 42 ***
+[observer] line 42 hit count: 0 (0.00%)
+[observer] wrote data/observer_20261214_011013_976790791_52261.csv
