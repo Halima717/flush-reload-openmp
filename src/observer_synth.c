@@ -190,10 +190,13 @@ int main(int argc, char **argv) {
 
     // 6. Write CSV (one row per line) for Step 9's analysis.
     char csvpath[256];
-    time_t now = time(NULL);
-    struct tm *tm = localtime(&now);
-    strftime(csvpath, sizeof(csvpath),
-             "data/observer_%Y%m%d_%H%M%S.csv", tm);
+    struct timespec ts;
+    clock_gettime(CLOCK_REALTIME, &ts);
+    struct tm *tm = localtime(&ts.tv_sec);
+    char buf[128];
+    strftime(buf, sizeof(buf), "data/observer_%Y%m%d_%H%M%S", tm);
+    snprintf(csvpath, sizeof(csvpath), "%s_%09ld_%d.csv",
+             buf, ts.tv_nsec, (int)getpid());
 
     FILE *f = fopen(csvpath, "w");
     if (!f) { perror("fopen (does data/ exist?)"); return 1; }
